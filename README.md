@@ -13,5 +13,5 @@ Last Updated: 2026 July 17
 - [videos](archives/video_library.md)
 
 ## blog table of contents
-- [currently](blog/currently.md)
-- [trackers](blog/trackers.md)
+- [currently](updates/currently.md)
+- [trackers](updates/trackers.md)
