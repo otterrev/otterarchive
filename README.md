@@ -2,7 +2,7 @@
 
 Hey, I'm Sky/Wonu (he/they)
 
-Feel free to check out what is meant to be my archives on here, although I will probably update semi-consistently.
+Feel free to check out what is meant to be my archives/(things i reference) on here, although I will probably update semi-consistently.
 
 Last Updated: 2026 Dec 16
 
