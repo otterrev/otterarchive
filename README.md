@@ -4,7 +4,7 @@ Hey, I'm Sky/Wonu (he/they)
 
 Feel free to check out what is meant to be my archives on here, although I will probably update semi-consistently.
 
-Last Updated: 2026 July 17
+Last Updated: 2026 Dec 16
 
 ## archive table of contents
 - [audiobooks/podcasts](archives/audiobooks+podcasts.md)
