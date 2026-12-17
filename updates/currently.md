@@ -14,6 +14,7 @@
 ## things im doing
 
 - working as a barista
+- reading song of ariran (kim san)
 - working on being able to touch my toes in both a seated/standing pike
 - working on being able to hold a figure 4 to my chest
 - listening to the Red Menace podcast
